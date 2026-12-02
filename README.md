@@ -4,6 +4,13 @@ An AI pair-programmer for the command line.
 
 LLM-powered shell commands, code generation, commit messages, code reviews, unit test generation, and more. Works with most popular LLMs including OpenAI, Claude, Gemini, Ollama, and more.
 
+> [!IMPORTANT]
+> **This repository is the legacy Cloving 0.x CLI.** It is kept for reference. The install and usage commands below, such as `cloving generate` and `cloving chat`, are 0.x commands.
+>
+> Today's Cloving lives in [cloving-ai/cloving-ai](https://github.com/cloving-ai/cloving-ai). It runs workflows with the coding agent you already use. To start, run `npx cloving init` in a git repository, then follow [My first local run](https://cloving.ai/docs/first-run). Coming from 0.x? Read [From the 0.x CLI](https://cloving.ai/docs/from-0).
+>
+> Both packages use the npm name `cloving`, and its `latest` tag is the current 1.x package. An unqualified `npm install cloving -g` or `npx cloving` installs that package, not the 0.x CLI described here.
+
 [![asciicast](https://asciinema.org/a/SCcxw4B2XFQaTD0GeDTk0xbuq.svg)](https://asciinema.org/a/SCcxw4B2XFQaTD0GeDTk0xbuq)
 
 Cloving CLI is a command line utility which integrates AI into your development workflow.
